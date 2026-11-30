@@ -427,10 +427,10 @@ window.AUDIO_FILES = {
         "file": "audio/2024c-81-1.mp3?v=bf890982"
     },
     "2024c-81-2": {
-        "hash": "e790264d",
+        "hash": "46998a56",
         "voice": "9ztfq2gddPmPeeVe1Jkk",
         "model": "eleven_v4",
-        "file": "audio/2024c-81-2.mp3?v=e790264d"
+        "file": "audio/2024c-81-2.mp3?v=46998a56"
     },
     "2024c-81-3": {
         "hash": "35076711",
