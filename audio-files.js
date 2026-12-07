@@ -899,5 +899,35 @@ window.AUDIO_FILES = {
         "voice": "9ztfq2gddPmPeeVe1Jkk",
         "model": "eleven_v4",
         "file": "audio/2026c-84-5.mp3?v=337113fa"
+    },
+    "2026c-93-1": {
+        "hash": "3b4c6610",
+        "voice": "9ztfq2gddPmPeeVe1Jkk",
+        "model": "eleven_v4",
+        "file": "audio/2026c-93-1.mp3?v=3b4c6610"
+    },
+    "2026c-93-2": {
+        "hash": "937aaa04",
+        "voice": "9ztfq2gddPmPeeVe1Jkk",
+        "model": "eleven_v4",
+        "file": "audio/2026c-93-2.mp3?v=937aaa04"
+    },
+    "2026c-93-3": {
+        "hash": "c31ead38",
+        "voice": "9ztfq2gddPmPeeVe1Jkk",
+        "model": "eleven_v4",
+        "file": "audio/2026c-93-3.mp3?v=c31ead38"
+    },
+    "2026c-93-4": {
+        "hash": "952004b1",
+        "voice": "9ztfq2gddPmPeeVe1Jkk",
+        "model": "eleven_v4",
+        "file": "audio/2026c-93-4.mp3?v=952004b1"
+    },
+    "2026c-93-5": {
+        "hash": "770dedab",
+        "voice": "9ztfq2gddPmPeeVe1Jkk",
+        "model": "eleven_v4",
+        "file": "audio/2026c-93-5.mp3?v=770dedab"
     }
 };
